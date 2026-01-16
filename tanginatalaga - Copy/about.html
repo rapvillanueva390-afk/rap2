@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        body {
+            background-image: url("qwert2.jpg");
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* NAVIGATION BAR */
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        li {
+            position: relative;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover {
+            background-color: #126C66;
+        }
+
+        /* ABOUT SECTION */
+        .about-section {
+            max-width: 800px;
+            margin: 50px auto;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        .about-section h1 {
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+
+        .about-section p {
+            line-height: 1.8;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .mission-vision {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .mission-vision div {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        @media (min-width: 600px) {
+            .mission-vision {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+            .mission-vision div {
+                width: 48%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <ul>
+        <li><a href="etongani.html">Home</a></li>
+        <li><a href="history2.html">About</a></li>
+        <li><a href="galery1.html">Order</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+
+    <!-- ABOUT SECTION -->
+    <div class="about-section">
+        <h1>About Us</h1>
+        <p> Your support means the world to us. Just like the perfect blend of tea, milk, and sweetness in every cup of milk tea, we aim to create a perfect mix of inspiration, creativity, and happiness for everyone who visits our site. Whether you’re a milk tea lover or just someone looking for a good vibe, we hope we’ve made your day a little sweeter!</p>
+        
+        <div class="mission-vision">
+            <div>
+                <h3>Our Mission</h3>
+                <p>Our mission is to create a space where everyone can enjoy the little things in life — just like savoring
+                     a refreshing cup of milk tea. </p>
+            </div>
+            <div>
+                <h3>Our Vision</h3>
+                <p>Our vision is to spread the love for milk tea to everyone, everywhere. We dream of a world where milk tea becomes more than just a trendy drink — it becomes a symbol of friendship, relaxation, and happiness. We aim to inspire people to slow down, enjoy every sip, and create sweet moments that last a lifetime.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
